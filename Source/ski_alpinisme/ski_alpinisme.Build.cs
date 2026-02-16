@@ -18,7 +18,9 @@ public class ski_alpinisme : ModuleRules
 			"StateTreeModule",
 			"GameplayStateTreeModule",
 			"UMG",
-			"Slate"
+			"Slate",
+			"Niagara",
+			"Landscape"
 		});
 
 		PrivateDependencyModuleNames.AddRange(new string[] { });
@@ -37,7 +39,12 @@ public class ski_alpinisme : ModuleRules
 			"ski_alpinisme/Variant_SideScrolling/AI",
 			"ski_alpinisme/Variant_SideScrolling/Gameplay",
 			"ski_alpinisme/Variant_SideScrolling/Interfaces",
-			"ski_alpinisme/Variant_SideScrolling/UI"
+			"ski_alpinisme/Variant_SideScrolling/UI",
+			"ski_alpinisme/Variant_SkiAlpinisme",
+			"ski_alpinisme/Variant_SkiAlpinisme/Terrain",
+			"ski_alpinisme/Variant_SkiAlpinisme/Environment",
+			"ski_alpinisme/Variant_SkiAlpinisme/Gameplay",
+			"ski_alpinisme/Variant_SkiAlpinisme/Interfaces"
 		});
 
 		// Uncomment if you are using Slate UI
